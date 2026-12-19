@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <TextView android:id="@+id/status" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:padding="10dp"
+            android:textSize="13sp" android:text="Acerca la tarjeta al móvil." />
+        <Button android:id="@+id/btnRead" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Leer tarjeta" />
+        <TextView android:id="@+id/mapView" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:fontFamily="monospace"
+            android:textSize="12sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Viajes" android:textSize="12sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <Button android:id="@+id/btnMinus" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="−" />
+            <EditText android:id="@+id/tripsIn" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:gravity="center" android:inputType="number"
+                android:textSize="22sp" android:text="0" />
+            <Button android:id="@+id/btnPlus" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="+" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btn10" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="10" />
+            <Button android:id="@+id/btn50" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="50" />
+            <Button android:id="@+id/btn100" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="100" />
+            <Button android:id="@+id/btn0" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:text="0" />
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Nombre" android:textSize="12sp" />
+        <EditText android:id="@+id/nameIn" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="text"
+            android:maxLength="25" android:hint="Sin nombre" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Contador secundario" android:textSize="12sp" />
+        <EditText android:id="@+id/secIn" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="number" android:text="0" />
+        <Button android:id="@+id/btnWrite" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Grabar en tarjeta" />
+        <Button android:id="@+id/btnVerify" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Verificar tarjeta" />
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Guardar .mfd" />
+        <Button android:id="@+id/btnOpen" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Abrir .mfd" />
+        <Button android:id="@+id/btnReset" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Volver al original" />
+        <TextView android:id="@+id/hexView" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:fontFamily="monospace"
+            android:textSize="9sp" />
+    </LinearLayout>
+</ScrollView>
